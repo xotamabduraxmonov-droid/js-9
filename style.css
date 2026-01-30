@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    height: 100%;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.palettes{
+    display: flex;
+    align-items: start;
+    gap: 100px;
+    margin-bottom: 100px;
+    max-height: 500px;
+}
+.palette1{
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 50px;
+    max-width: 460px;
+    width: 100%;
+    max-height: 160px;
+    height: 100%;
+    margin-top: 100px;
+    border-radius: 6%;
+}
+.palette2{
+    border: 5px solid black;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 50px;
+    max-width: 460px;
+    width: 100%;
+    max-height: 160px;
+    height: 100%;
+    margin-top: 100px;
+    border-radius: 6%;
+}
+
+
+
+.item1 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: red;
+}
+
+.item2 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: blue;
+}
+
+.item3 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: yellow;
+}
+
+.item4 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: purple;
+}
+
+.item5 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: green;
+}
+
+
+
+
+.item6 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: red;
+}
+
+.item7 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: blue;
+}
+
+.item8 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: yellow;
+}
+
+.item9 {
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: purple;
+}
+.item10{
+    width: 50px;
+    height: 50px;
+    border: 5px solid black;
+    border-radius: 10%;
+    background-color: green;
+}
+
+
+
+.blocks{
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    grid-template-rows: repeat(2, 300px);
+    gap: 50px;
+    margin-top: 50px;
+    flex-direction: row;
+}
+.block{
+    border: 10px solid black;
+    border-radius: 10%;
+}
